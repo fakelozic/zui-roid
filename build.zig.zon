@@ -6,8 +6,8 @@
     .dependencies = .{
         // To work on both at once: `zig build test --fork=../zui`, or `ZUI=../zui scripts/check.sh`.
         .zui = .{
-            .url = "git+https://github.com/fakelozic/zui#c63ecbf0a2ca074f98db1c6a157dd33c24d728dc3e33facd9898d3a1944d4418",
-            .hash = "zui-0.2.0-dev-AKvLmEY2WACMl4VPQL4gwVnLQG5scsQXoS4gr1J96g5k",
+            .url = "git+https://github.com/fakelozic/zui#a3f88416b943645f89f056c075909651d260374a66db1b7d1dc21e5e7b9715c9",
+            .hash = "zui-0.2.0-dev-AKvLmD_TXgApK_xZI4jFAAT4gNGSd1Z6XL7LRgxL0zES",
         },
     },
     .paths = .{ "build.zig", "build.zig.zon", "src", "kotlin", "LICENSE", "README.md" },
