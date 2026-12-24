@@ -23,8 +23,9 @@
 //! the NDK has no BGRA), so the copy swaps red and blue on the way.
 
 const std = @import("std");
-const os = @import("os");
-const draw = @import("draw");
+const zui = @import("zui");
+const os = zui.os;
+const draw = zui.draw;
 const ndk = @import("ndk.zig");
 
 const DeviceRect = draw.DeviceRect;

@@ -1,0 +1,14 @@
+.{
+    .name = .zui_roid,
+    .version = "0.1.0-dev",
+    .fingerprint = 0xf073a905b7c2ec9,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{
+        // To work on both at once: `zig build test --fork=../zui`, or `ZUI=../zui scripts/check.sh`.
+        .zui = .{
+            .url = "git+https://github.com/fakelozic/zui#c63ecbf0a2ca074f98db1c6a157dd33c24d728dc3e33facd9898d3a1944d4418",
+            .hash = "zui-0.2.0-dev-AKvLmEY2WACMl4VPQL4gwVnLQG5scsQXoS4gr1J96g5k",
+        },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "src", "kotlin", "LICENSE", "README.md" },
+}

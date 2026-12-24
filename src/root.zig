@@ -1,15 +1,17 @@
-//! zui.android: a zui app as an Android app. The same `view` a Linux window calls draws an
+//! zui-roid: a zui app as an Android app. The same `view` a Linux window calls draws an
 //! Android activity, on the CPU, into the window Android gives it.
 //!
 //! ```zig
+//! const roid = @import("zui_roid");
+//!
 //! var state: State = .{};
 //! comptime {
-//!     zui.android.exportActivity(State, &state, .{ .view = view });
+//!     roid.exportActivity(State, &state, .{ .view = view });
 //! }
 //! ```
 //!
 //! The app is a native library behind a small Kotlin activity, `ZuiActivity`
-//! (src/android/kotlin/), a `NativeActivity` that does what only Java can on Android 16 and
+//! (kotlin/), a `NativeActivity` that does what only Java can on Android 16 and
 //! later: the window's insets and the system's gesture strips (edge-to-edge is enforced from
 //! target SDK 36, and the NDK has no insets call), the back gesture (from target SDK 36 a back key is never delivered to the app,
 //! and only an `OnBackInvokedCallback` hears it), haptics through the view, the status bar's
@@ -34,10 +36,12 @@
 
 const std = @import("std");
 const builtin = @import("builtin");
-const os = @import("os");
-const draw = @import("draw");
-const text = @import("text");
-const ui = @import("ui");
+/// The zui this package was built with: what `view` draws into comes from here.
+pub const zui = @import("zui");
+const os = zui.os;
+const draw = zui.draw;
+const text = zui.text;
+const ui = zui.ui;
 
 /// The NDK, declared by hand.
 pub const ndk = @import("ndk.zig");

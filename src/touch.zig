@@ -6,7 +6,8 @@
 //! each tap still counts, in order. The finger let go of is ignored until it lifts.
 
 const std = @import("std");
-const ui = @import("ui");
+const zui = @import("zui");
+const ui = zui.ui;
 
 /// One touch sample, in logical pixels.
 pub const Touch = struct {

@@ -1,4 +1,4 @@
-// The Java side of a zui app on Android (src/android/root.zig says why it exists).
+// The Java side of a zui app on Android (src/root.zig says why it exists).
 //
 // A NativeActivity that tells the native library what only Java can know, and does what only
 // Java can do:
